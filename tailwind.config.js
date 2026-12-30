@@ -22,17 +22,20 @@ module.exports = {
           dark: '#E0E0E0',
         },
         'wrfc': {
-          navy: '#002B5C',
-          red: '#C8102E',
+          royal: '#0000CC',
+          cream: '#F3EEE0',
+          blossom: '#F08FB0',
+          navy: '#000062',
+          red: '#E60000',
           teal: '#00A7B5',
           magenta: '#E31C79',
         }
       },
       fontFamily: {
-        display: ['var(--font-bebas-neue)', 'sans-serif'],
-        heading: ['var(--font-titillium-web)', 'sans-serif'],
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        accent: ['var(--font-quantico)', 'monospace'],
+        display: ['var(--font-saira)', 'sans-serif'],
+        heading: ['var(--font-saira)', 'sans-serif'],
+        sans: ['var(--font-barlow)', 'system-ui', 'sans-serif'],
+        accent: ['var(--font-barlow)', 'sans-serif'],
         mono: ['var(--font-mono)'],
       },
       keyframes: {

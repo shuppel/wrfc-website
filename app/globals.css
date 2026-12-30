@@ -153,7 +153,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-heading tracking-wide;
+    @apply font-heading;
   }
 
   body {
@@ -185,7 +185,7 @@
     opacity: 0.8;
   }
 
-  /* Display Text - Bebas Neue */
+  /* Display Text */
   .display-large {
     @apply font-display text-6xl md:text-7xl lg:text-8xl tracking-wide uppercase;
   }
@@ -198,7 +198,7 @@
     @apply font-display text-4xl md:text-5xl tracking-wide uppercase;
   }
 
-  /* Headings - Titillium Web */
+  /* Headings - Saira Extra Condensed */
   h1 {
     @apply font-heading text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight;
   }
@@ -215,7 +215,7 @@
     @apply font-heading text-xl md:text-2xl font-semibold;
   }
 
-  /* Body Text - Inter */
+  /* Body Text - Barlow */
   p {
     @apply font-sans text-base md:text-lg leading-relaxed;
   }
@@ -225,7 +225,7 @@
     @apply font-heading text-base font-medium;
   }
 
-  /* Accent Text - Quantico */
+  /* Accent Text */
   .accent-text {
     @apply font-accent font-semibold tracking-wide;
   }
@@ -284,6 +284,16 @@
     font-family: var(--font-pixel);
     @apply text-sm;
   }
+}
+
+/* The diagonal stripes from the club jersey, used as section dividers. */
+.jersey-stripes {
+  height: 3.625rem;
+  background: #F3EEE0 repeating-linear-gradient(-58deg, #0000A8 0 5px, transparent 5px 13px);
+}
+
+.jersey-stripes-blossom {
+  background: #fff repeating-linear-gradient(-58deg, #F08FB0 0 5px, transparent 5px 13px);
 }
 
 .bg-paper {

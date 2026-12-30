@@ -186,7 +186,7 @@ const sections: FaqSection[] = [
       {
         question: 'When is the next Cherry Blossom Tournament and how do teams enter?',
         answer:
-          'The next edition takes place in spring 2027. The date, venue and entry fees have not yet been announced, and registration is not yet open — it typically opens in December, with teams that played the previous year notified first. Teams wanting to be on the notification list should email cbt-chair@washingtonrugby.org.'
+          'The next edition takes place in spring 2027. The date, venue and entry fees have not yet been announced, and registration is not yet open. Teams that played the previous year are notified first. Teams wanting to be on the notification list should email cbt-chair@washingtonrugby.org.'
       }
     ]
   }

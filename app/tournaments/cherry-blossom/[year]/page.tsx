@@ -6,6 +6,7 @@ import { Card } from '@/components/ui/card';
 import { Calendar, MapPin, Trophy, Users, ArrowLeft, Clock, CheckCircle, Ticket } from '@phosphor-icons/react';
 import TournamentRegistration from '@/components/feature/tournament/TournamentRegistration';
 import { getTournamentByYear, getHistoricalTournaments } from '@/data/cherry-blossom-tournaments';
+import CherryBlossomStub from '@/components/feature/tournament/CherryBlossomStub';
 import { ZEFFY_LINKS } from '@/data/zeffy-links';
 
 export default function CherryBlossomYearPage({ params }: { params: { year: string } }) {
@@ -33,7 +34,6 @@ export default function CherryBlossomYearPage({ params }: { params: { year: stri
     ],
     registrationOpen: false,
     feesConfirmed: false,
-    registrationOpens: 'December 2026',
     registrationCloses: undefined as string | undefined,
     paymentDeadlineDays: 14,
     highlights: [
@@ -71,6 +71,11 @@ export default function CherryBlossomYearPage({ params }: { params: { year: stri
   };
 
   const isUpcoming = tournamentData.status === 'upcoming';
+
+  if (isUpcoming && !tournamentData.registrationOpen) {
+    return <CherryBlossomStub tournament={tournamentData} />;
+  }
+
   const registrationLink = ZEFFY_LINKS.cherryBlossom.registration;
 
   return (
@@ -127,7 +132,7 @@ export default function CherryBlossomYearPage({ params }: { params: { year: stri
       </section>
 
       {/* Navigation Bar */}
-      <nav className="sticky top-0 z-50 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-sm">
+      <nav className="sticky top-20 z-40 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-sm">
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-16">
             <Link href="/tournaments" className="flex items-center text-gray-600 dark:text-gray-100 hover:text-wrfc-navy dark:hover:text-blue-400">

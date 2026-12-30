@@ -69,7 +69,7 @@ export default function TournamentBracketPage({ params }: { params: { year: stri
   return (
     <div className="min-h-screen bg-white dark:bg-gray-900">
       {/* Navigation Bar */}
-      <nav className="sticky top-0 z-50 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-sm">
+      <nav className="sticky top-20 z-40 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-sm">
         <div className="container mx-auto px-4">
           <div className="flex items-center h-16">
             <Link 

@@ -5,25 +5,18 @@ import Footer from '../components/layout/Footer'
 import ArticleDrawerWrapper from '../components/layout/ArticleDrawerWrapper'
 import { ThemeProvider } from '../contexts/ThemeContext'
 import './globals.css'
-import { Inter } from 'next/font/google'
-import { Bebas_Neue, Titillium_Web, Quantico } from 'next/font/google'
+import { Barlow, Saira_Extra_Condensed } from 'next/font/google'
 import { OrganizationJsonLd, WebsiteJsonLd } from '../components/JsonLd'
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
-const bebasNeue = Bebas_Neue({ 
-  weight: '400',
+const barlow = Barlow({
+  weight: ['400', '500', '600', '700'],
   subsets: ['latin'],
-  variable: '--font-bebas-neue',
+  variable: '--font-barlow',
 })
-const titilliumWeb = Titillium_Web({
-  weight: ['400', '600', '700'],
+const saira = Saira_Extra_Condensed({
+  weight: ['600', '700', '800'],
   subsets: ['latin'],
-  variable: '--font-titillium-web',
-})
-const quantico = Quantico({
-  weight: ['400', '700'],
-  subsets: ['latin'],
-  variable: '--font-quantico',
+  variable: '--font-saira',
 })
 
 export const metadata: Metadata = {
@@ -108,7 +101,7 @@ export const metadata: Metadata = {
       {
         rel: 'mask-icon',
         url: '/logos/icon.png',
-        color: '#003366',
+        color: '#0000CC',
       }
     ],
   },
@@ -136,11 +129,11 @@ export default function RootLayout({
         <WebsiteJsonLd />
         <script async src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script>
       </head>
-      <body className={`${inter.variable} ${bebasNeue.variable} ${titilliumWeb.variable} ${quantico.variable} font-sans min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 flex flex-col`}>
+      <body className={`${barlow.variable} ${saira.variable} font-sans min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 flex flex-col`}>
         <meta name="application-name" content="Washington Rugby Football Club" />
         <ThemeProvider>
           <Header />
-          <main className="flex-grow pt-24">
+          <main className="flex-grow pt-20">
             {children}
           </main>
           <Footer />

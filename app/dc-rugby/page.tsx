@@ -223,7 +223,7 @@ export default function DCRugbyPage() {
             </div>
             <div className="relative">
               <Image
-                src="/assets/pictures/team_practice.jpg"
+                src="/assets/pictures/throw_skill_2025.png"
                 alt="DC Rugby Training - WRFC Practice Session"
                 width={600}
                 height={400}
