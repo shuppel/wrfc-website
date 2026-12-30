@@ -87,12 +87,12 @@ export const metadata: Metadata = {
         type: 'image/x-icon',
       },
       {
-        url: '/logos/icon-32x32.png',
+        url: '/logos/icon-32x32.png?v=2',
         sizes: '32x32',
         type: 'image/png',
       },
       {
-        url: '/logos/icon-192x192.png',
+        url: '/logos/icon-192x192.png?v=2',
         sizes: '192x192',
         type: 'image/png',
       }
