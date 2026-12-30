@@ -1,5 +1,5 @@
 export const DEFAULT_TEAM_LOGO = '/logos/mys-team.png'
-export const WRFC_LOGO = '/logos/wrfc_logo.png'
+export const WRFC_LOGO = '/logos/wrfc-crest.png'
 
 export function getTeamLogo(logoPath: string | undefined): string {
   // Always return the default logo if no logo path is provided

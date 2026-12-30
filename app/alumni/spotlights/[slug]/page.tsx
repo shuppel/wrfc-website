@@ -91,7 +91,7 @@ export default function AlumniSpotlightPage({ params }: AlumniSpotlightPageProps
             name: 'Washington Rugby Football Club',
             logo: {
               '@type': 'ImageObject',
-              url: 'https://washingtonrugby.org/logos/wrfc_logo.png'
+              url: 'https://washingtonrugby.org/logos/wrfc-crest.png'
             }
           },
           description: `Alumni spotlight featuring ${name}, WRFC player from ${yearsPlayed}`,

@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     description: 'DC\'s oldest rugby club, founded 1963. D1, D3 and social sides, coached by two USA Eagles internationals, and the club that founded Washington DC Youth Rugby. New players welcome.',
     images: [
       {
-        url: '/logos/wrfc_logo.png',
+        url: '/logos/wrfc-crest.png',
         width: 1200,
         height: 630,
         alt: 'Washington Rugby Football Club - DC\'s First Rugby Club',
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Washington Rugby Football Club | DC\'s Oldest Rugby Club, Founded 1963',
     description: 'DC\'s oldest rugby club, founded 1963. D1, D3 and social sides, coached by two USA Eagles internationals, and the club that founded Washington DC Youth Rugby. New players welcome.',
-    images: ['/logos/wrfc_logo.png'],
+    images: ['/logos/wrfc-crest.png'],
     creator: '@WRFC_DC',
     site: '@WRFC_DC',
   },
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: '/logos/favicon.ico',
+        url: '/logos/favicon.ico?v=2',
         sizes: 'any',
         type: 'image/x-icon',
       },
@@ -98,14 +98,14 @@ export const metadata: Metadata = {
       }
     ],
     apple: {
-      url: '/logos/apple-icon.png',
+      url: '/logos/apple-icon.png?v=2',
       sizes: '180x180',
       type: 'image/png',
     },
     other: [
       {
         rel: 'mask-icon',
-        url: '/logos/icon.png',
+        url: '/logos/icon.png?v=2',
         color: '#0000CC',
       }
     ],

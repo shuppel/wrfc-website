@@ -54,7 +54,7 @@ export default function BlogContent({ structuredData, posts = [] }: BlogContentP
       featuredImage: { url: '/assets/pictures/2022_d2_champs.png' },
       author: {
         name: 'WRFC Communications',
-        picture: { url: '/logos/wrfc_logo.png' },
+        picture: { url: '/logos/wrfc-crest.png' },
         title: 'Communications Team'
       },
       categories: ['Match Reports'],
@@ -71,7 +71,7 @@ export default function BlogContent({ structuredData, posts = [] }: BlogContentP
       featuredImage: { url: '/assets/art/tournament_banner_watercolor.png' },
       author: {
         name: 'Tournament Director',
-        picture: { url: '/logos/wrfc_logo.png' },
+        picture: { url: '/logos/wrfc-crest.png' },
         title: 'Tournament Committee'
       },
       categories: ['Tournaments', 'Club News'],
@@ -88,7 +88,7 @@ export default function BlogContent({ structuredData, posts = [] }: BlogContentP
       featuredImage: { url: '/assets/pictures/throw_skill_2025.png' },
       author: {
         name: 'Sarah Johnson',
-        picture: { url: '/logos/wrfc_logo.png' },
+        picture: { url: '/logos/wrfc-crest.png' },
         title: 'Content Writer'
       },
       categories: ['Player Features'],
@@ -182,7 +182,7 @@ export default function BlogContent({ structuredData, posts = [] }: BlogContentP
                 <div className="grid md:grid-cols-2 gap-0">
                   <div className="relative h-64 md:h-full">
                     <Image
-                      src={featuredPost.featuredImage?.url || '/logos/wrfc_logo.png'}
+                      src={featuredPost.featuredImage?.url || '/logos/wrfc-crest.png'}
                       alt={featuredPost.title}
                       fill
                       className="object-cover"
@@ -283,7 +283,7 @@ function BlogPostCard({ post }: { post: BlogPostCardData }) {
       <Card className="h-full overflow-hidden hover:shadow-lg transition-shadow duration-300">
         <div className="relative h-48 overflow-hidden">
           <Image
-            src={post.featuredImage?.url || '/logos/wrfc_logo.png'}
+            src={post.featuredImage?.url || '/logos/wrfc-crest.png'}
             alt={post.title}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-300"

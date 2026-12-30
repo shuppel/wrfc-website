@@ -71,7 +71,7 @@ The project has a strong focus on SEO:
 
 - The look ("Kit") comes from the crest and jersey: `wrfc-blue`, `wrfc-red`, white, flat full-width bands and the `.jersey-stripes` divider. `wrfc-blossom` pink is for the Cherry Blossom Tournament only
 - Headings use Saira Extra Condensed (`font-heading`), body text uses Barlow (`font-sans`)
-- The logo is `/public/logos/wrfc_logo.png`; render it with `components/Logo.tsx`
+- The logo is `/public/logos/wrfc-crest.png`; render it with `components/Logo.tsx`. Images are cached for a year, so give a replacement a new file name
 - The header, mobile menu and footer all read their links from `/data/navigation.ts`
 - An upcoming Cherry Blossom edition shows `CherryBlossomStub` until `registrationOpen` is true in `/data/cherry-blossom-tournaments.ts`
 

@@ -110,7 +110,7 @@ export default function DCRugbyPage() {
             <div className="flex justify-center mb-8">
               <div className="relative w-32 h-32">
                 <Image
-                  src="/logos/wrfc_logo.png"
+                  src="/logos/wrfc-crest.png"
                   alt="DC Rugby Club Logo - WRFC"
                   fill
                   className="object-contain"
