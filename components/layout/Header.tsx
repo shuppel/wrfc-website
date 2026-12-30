@@ -40,7 +40,7 @@ export default function Header() {
   const closeMenu = () => setIsMenuOpen(false)
 
   return (
-    <header className="fixed top-0 z-[60] w-full bg-wrfc-royal text-white">
+    <header className="fixed top-0 z-[60] w-full bg-wrfc-blue text-white">
       <div className="container mx-auto flex h-20 items-center justify-between px-5">
         <Link href="/" aria-label="Washington Rugby home" className={`rounded ${focusRing}`} onClick={closeMenu}>
           <Logo className="h-[76px] w-16" priority />
@@ -73,7 +73,7 @@ export default function Header() {
                         <NavAnchor
                           item={item}
                           onClick={() => setOpenSection(null)}
-                          className="block px-5 py-2.5 font-sans text-base font-medium hover:bg-wrfc-cream focus:outline-none focus-visible:bg-wrfc-cream"
+                          className="block px-5 py-2.5 font-sans text-base font-medium hover:bg-wrfc-blue-50 focus:outline-none focus-visible:bg-wrfc-blue-50"
                         />
                       </li>
                     ))}
@@ -107,7 +107,7 @@ export default function Header() {
       </div>
 
       {isMenuOpen && (
-        <nav id="mobile-menu" aria-label="Main" className="h-[calc(100dvh-5rem)] overflow-y-auto bg-wrfc-royal px-5 pb-10 lg:hidden">
+        <nav id="mobile-menu" aria-label="Main" className="h-[calc(100dvh-5rem)] overflow-y-auto bg-wrfc-blue px-5 pb-10 lg:hidden">
           <ul>
             {navSections.map((section) => {
               const isOpen = openSection === section.label
@@ -121,7 +121,7 @@ export default function Header() {
                   >
                     <span>
                       <span className="block font-heading text-5xl font-extrabold leading-none">{section.label}</span>
-                      <span className="mt-1 block font-sans text-base text-blue-50">{section.summary}</span>
+                      <span className="mt-1 block font-sans text-base text-wrfc-blue-50">{section.summary}</span>
                     </span>
                     <CaretDown className={`h-6 w-6 shrink-0 ${isOpen ? 'rotate-180' : ''}`} weight="bold" />
                   </button>

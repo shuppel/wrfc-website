@@ -12,7 +12,7 @@ export default function Footer() {
           <div>
             <Logo className="h-24 w-20" />
             <p className="mt-4 font-heading text-3xl font-extrabold leading-none">Washington Rugby Football Club</p>
-            <p className="mt-2 text-base text-blue-100">Est. 1963</p>
+            <p className="mt-2 text-base text-wrfc-blue-100">Est. 1963</p>
           </div>
 
           {navSections.map((section) => (
@@ -21,7 +21,7 @@ export default function Footer() {
               <ul>
                 {section.items.map((item) => (
                   <li key={item.href}>
-                    <NavAnchor item={item} className="block py-1.5 font-sans text-base font-normal text-blue-50 hover:underline" />
+                    <NavAnchor item={item} className="block py-1.5 font-sans text-base font-normal text-wrfc-blue-50 hover:underline" />
                   </li>
                 ))}
               </ul>
@@ -46,7 +46,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-6 flex flex-col gap-3 text-sm text-blue-100 md:flex-row md:justify-between">
+        <div className="mt-6 flex flex-col gap-3 text-sm text-wrfc-blue-100 md:flex-row md:justify-between">
           <div>
             © {new Date().getFullYear()} Washington DC Rugby Foundation. All rights reserved. Website powered by{' '}
             <a href="https://nodetus.com" target="_blank" rel="noopener noreferrer" className="underline">Nodetus</a>, your friendly AI Integrators.

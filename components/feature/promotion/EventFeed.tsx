@@ -62,7 +62,7 @@ export default function EventFeed({ renderedAt }: EventFeedProps) {
         </h2>
         <Link
           href="/schedule/events"
-          className="inline-flex items-center gap-1 text-sm font-semibold text-blue-50 hover:text-white rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+          className="inline-flex items-center gap-1 text-sm font-semibold text-wrfc-blue-50 hover:text-white rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
         >
           Full schedule
           <ArrowRight className="w-4 h-4" weight="bold" />
@@ -126,21 +126,21 @@ function FeedRow({
 
       {/* Details */}
       <div className="min-w-0 flex-1">
-        <p className="text-sm font-semibold text-blue-100">
+        <p className="text-sm font-semibold text-wrfc-blue-100">
           {highlight ? 'Next up' : KIND_LABEL[item.kind]}
-          {item.recurrence && <span className="text-blue-100"> · {item.recurrence}</span>}
+          {item.recurrence && <span className="text-wrfc-blue-100"> · {item.recurrence}</span>}
         </p>
         <p className="text-lg font-semibold text-white leading-snug">
           {item.title}
         </p>
         {item.note && (
-          <p className="mt-1 inline-flex items-center gap-1 text-sm text-blue-100">
+          <p className="mt-1 inline-flex items-center gap-1 text-sm text-wrfc-blue-100">
             <InstagramLogo className="w-3.5 h-3.5" weight="bold" />
             {item.note}
           </p>
         )}
         {(time || item.location) && (
-          <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-sm text-blue-100">
+          <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-sm text-wrfc-blue-100">
             {time && (
               <span className="inline-flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5" weight="bold" />

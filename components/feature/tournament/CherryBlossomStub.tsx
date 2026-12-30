@@ -67,7 +67,7 @@ export default function CherryBlossomStub({ tournament }: { tournament: Tourname
       <p className="px-5 py-4 text-center text-base md:text-base">{CBT_EMAIL}</p>
 
       <div className="jersey-stripes jersey-stripes-blossom" aria-hidden="true" />
-      <section className="bg-wrfc-royal text-white">
+      <section className="bg-wrfc-blue text-white">
         <div className="container mx-auto px-5 py-14 lg:py-20">
           <h2 className="font-heading text-6xl font-extrabold leading-[.9] md:text-7xl">Past winners</h2>
           <ul className="mt-6">
@@ -78,7 +78,7 @@ export default function CherryBlossomStub({ tournament }: { tournament: Tourname
                     <span className="font-heading text-6xl font-extrabold leading-none">{edition.year}</span>
                     <span>
                       <span className="block text-xl font-semibold">{champion.team}</span>
-                      <span className="block text-blue-50">
+                      <span className="block text-wrfc-blue-50">
                         {champion.division}
                         {champion.runnerUp ? `, over ${champion.runnerUp}` : ''}
                       </span>

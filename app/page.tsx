@@ -84,7 +84,7 @@ export default function Home() {
       <JsonLd type="Organization" data={structuredData} />
       
       {/* Hero */}
-      <section className="bg-wrfc-royal text-white">
+      <section className="bg-wrfc-blue text-white">
         <div className="lg:grid lg:grid-cols-2">
           <div className="flex flex-col justify-center px-5 pb-6 pt-4 lg:py-16 lg:pl-[max(1.25rem,calc((100vw-1400px)/2))]">
             <h1 className="font-heading text-[25vw] font-extrabold leading-[.86] sm:text-[8.5rem] md:text-[10rem] lg:text-[clamp(7rem,12.5vw,13rem)]">
@@ -124,7 +124,7 @@ export default function Home() {
 
       {/* The week */}
       <div className="jersey-stripes" aria-hidden="true" />
-      <section aria-label="The week" className="bg-wrfc-cream text-wrfc-navy">
+      <section aria-label="The week" className="bg-white text-wrfc-navy">
         <dl className="container mx-auto grid grid-cols-3 gap-3 px-5 py-8 lg:py-12">
           {WEEK.map(({ day, what }) => (
             <div key={day}>
@@ -140,7 +140,7 @@ export default function Home() {
       <section className="bg-white text-wrfc-navy">
         <Link
           href="/tournaments/cherry-blossom"
-          className="group container mx-auto block px-5 py-12 focus:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-wrfc-royal lg:py-20"
+          className="group container mx-auto block px-5 py-12 focus:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-wrfc-blue lg:py-20"
         >
           <span className="block font-heading text-8xl font-extrabold leading-[.86] text-wrfc-red md:text-[11rem]">
             {tournament.date}
@@ -155,7 +155,7 @@ export default function Home() {
       </section>
 
       {/* The club */}
-      <section className="bg-wrfc-royal text-white">
+      <section className="bg-wrfc-blue text-white">
         <div className="container mx-auto grid gap-12 px-5 py-14 md:grid-cols-3 md:gap-8 lg:py-20">
           {STORIES.map(({ title, body, image, alt }) => (
             <article key={title}>
@@ -170,7 +170,7 @@ export default function Home() {
       </section>
 
       {/* Quick links */}
-      <nav aria-label="More from the club" className="bg-wrfc-royal text-white">
+      <nav aria-label="More from the club" className="bg-wrfc-blue text-white">
         <ul className="container mx-auto px-5 pb-14">
           {QUICK_LINKS.map((item) => (
             <li key={item.href} className="border-t-2 border-white/30">
@@ -182,7 +182,7 @@ export default function Home() {
 
       {/* Join */}
       <div className="jersey-stripes" aria-hidden="true" />
-      <section id="join" className="scroll-mt-20 bg-wrfc-cream text-wrfc-navy">
+      <section id="join" className="scroll-mt-20 bg-white text-wrfc-navy">
         <div className="container mx-auto px-5 py-14 lg:py-20">
           <h2 className="font-heading text-6xl font-extrabold leading-[.9] md:text-8xl">Come to a practice</h2>
           <p className="mb-8 mt-4 max-w-2xl text-lg md:text-xl">
