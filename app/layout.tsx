@@ -111,9 +111,6 @@ export const metadata: Metadata = {
     ],
   },
   category: 'sports',
-  verification: {
-    google: 'YOUR-GOOGLE-VERIFICATION-ID', // You'll need to add this
-  },
   other: {
     'geo.region': 'US-DC',
     'geo.placename': 'Washington',

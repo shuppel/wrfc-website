@@ -39,6 +39,7 @@ const STORIES = [
 ]
 
 const QUICK_LINKS: NavItem[] = [
+  { label: 'New to rugby in DC?', href: '/dc-rugby' },
   { label: 'Fixtures and results', href: '/schedule/game' },
   { label: 'Players', href: '/teams/players' },
   { label: 'Club history', href: '/about/history' },
@@ -115,7 +116,7 @@ export default function Home() {
               DC&apos;s oldest rugby club. New players welcome.
             </h2>
             <p className="mt-5 max-w-xl text-lg md:text-xl">
-              Founded 1963. We run D1, D3 and social sides, so everyone who commits gets a game. No experience needed.
+              Washington Rugby Football Club was founded in Washington, DC in 1963. We run D1, D3 and social sides, so everyone who commits gets a game. No experience needed.
             </p>
           </div>
           <EventFeed renderedAt={new Date().toISOString()} />

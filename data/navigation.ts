@@ -25,7 +25,8 @@ export const navSections: NavSection[] = [
       { label: 'Join the club', href: '/membership' },
       { label: 'Practice', href: '/schedule/practice' },
       { label: 'Common questions', href: '/faq' },
-      { label: 'Rugby in DC', href: '/dc-rugby' },
+      { label: 'New to rugby in DC?', href: '/dc-rugby' },
+      { label: 'Rugby near you', href: '/local' },
     ],
   },
   {

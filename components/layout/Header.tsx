@@ -30,17 +30,22 @@ export default function Header() {
       setIsMenuOpen(false)
       setOpenSection(null)
     }
+    // The menu and its Close button are hidden at the desktop breakpoint
+    const desktop = window.matchMedia('(min-width: 1024px)')
+    const onBreakpoint = () => setIsMenuOpen(false)
     window.addEventListener('keydown', onKeyDown)
+    desktop.addEventListener('change', onBreakpoint)
     return () => {
       document.body.style.overflow = ''
       window.removeEventListener('keydown', onKeyDown)
+      desktop.removeEventListener('change', onBreakpoint)
     }
   }, [isMenuOpen])
 
   const closeMenu = () => setIsMenuOpen(false)
 
   return (
-    <header className="fixed top-0 z-[60] w-full bg-wrfc-blue text-white">
+    <header className="fixed top-0 z-50 w-full bg-wrfc-blue text-white">
       <div className="container mx-auto flex h-20 items-center justify-between px-5">
         <Link href="/" aria-label="Washington Rugby home" className={`rounded ${focusRing}`} onClick={closeMenu}>
           <Logo className="h-[76px] w-16" priority />
