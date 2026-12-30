@@ -6,7 +6,7 @@ import JsonLd, { FAQPageJsonLd } from '../../components/JsonLd'
 
 // Generate metadata for the DC Rugby page
 export const metadata = generateSEOMetadata({
-  title: 'Playing Rugby in DC | Washington Rugby Football Club',
+  title: 'Playing Rugby in DC: Clubs, Costs & First Practice',
   description: 'A straight answer to how adult rugby works in Washington, DC: which clubs exist, what WRFC offers, how the season runs across fall 15s, winter, spring 15s and summer 7s, what it costs, and what your first practice is like. No experience required.',
   path: '/dc-rugby'
 });

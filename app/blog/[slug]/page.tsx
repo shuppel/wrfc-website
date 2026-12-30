@@ -24,8 +24,9 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   const { title, excerpt, featuredImage } = post;
 
   return {
-    title: `${title} | WRFC Blog`,
+    title,
     description: excerpt,
+    alternates: { canonical: `https://washingtonrugby.org/blog/${params.slug}` },
     openGraph: {
       title: `${title} | Washington Rugby Football Club Blog`,
       description: excerpt,

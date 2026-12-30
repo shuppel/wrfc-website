@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Card } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Calendar, MapPin, Trophy, ArrowRight } from '@phosphor-icons/react/dist/ssr';
-import { getStructuredData } from '../utils/seo'
+import { generateMetadata, getStructuredData } from '../utils/seo'
 import { BreadcrumbJsonLd } from '../../components/JsonLd'
 import JsonLd from '../../components/JsonLd'
 import { Button } from '@/components/ui/button';
@@ -11,6 +11,8 @@ import RegisterButton from '@/components/RegisterButton';
 import { getAllTournaments } from '@/data/tournaments';
 import { getTournamentByYear } from '@/data/cherry-blossom-tournaments';
 import { formatDate } from '@/lib/utils';
+
+export const metadata = generateMetadata('tournaments');
 
 interface Tournament {
   id: string;
@@ -266,32 +268,9 @@ export default async function TournamentsPage() {
     console.warn('Failed to fetch tournaments from Contentful:', error);
     contentfulTournaments = [];
   }
-  // Additional structured data specific to the tournaments page
-  const structuredData = getStructuredData('tournaments', {
-    '@type': 'Event',
-    eventStatus: 'https://schema.org/EventScheduled',
-    organizer: {
-      '@type': 'SportsOrganization',
-      name: 'Washington Rugby Football Club',
-      url: 'https://washingtonrugby.org'
-    },
-    location: {
-      '@type': 'Place',
-      name: 'Washington DC Area Rugby Fields',
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'Washington',
-        addressRegion: 'DC',
-        addressCountry: 'US'
-      }
-    },
-    offers: {
-      '@type': 'Offer',
-      url: 'https://washingtonrugby.org/tournaments',
-      availability: 'https://schema.org/InStock',
-      validFrom: '2024-01-01'
-    }
-  });
+  // Not an Event: Google rejects events without a start date, and this page
+  // lists several tournaments.
+  const structuredData = getStructuredData('tournaments');
 
   const displayTournaments = contentfulTournaments.length > 0 
     ? contentfulTournaments.map(t => ({
@@ -326,7 +305,7 @@ export default async function TournamentsPage() {
           { name: 'Tournaments', item: '/tournaments' }
         ]} 
       />
-      <JsonLd type="Event" data={structuredData} />
+      <JsonLd type="WebPage" data={structuredData} />
 
       {/* Hero Section */}
       <section className="relative h-[50vh] flex items-center justify-center">

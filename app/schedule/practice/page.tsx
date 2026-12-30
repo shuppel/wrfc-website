@@ -6,7 +6,7 @@ import { Barbell, Circle, User, FileText, Users, Buildings } from "@phosphor-ico
 
 export const metadata: Metadata = generateSEOMetadata({
   title: 'Practice Schedule',
-  description: 'Washington Rugby Circle Club practice schedule and training sessions. Join us for D1, D3, and social rugby practices at Wallenberg Field and Rosedale Recreation Center.',
+  description: 'Washington Rugby Football Club practices Tuesday and Thursday evenings in Washington, DC. See training times, fields and what a session looks like. New players welcome.',
   path: '/schedule/practice'
 })
 
@@ -14,7 +14,7 @@ export default function PracticeSchedulePage() {
   const structuredData = getStructuredData('practice-schedule', {
     '@type': 'WebPage',
     name: 'Practice Schedule - WRFC',
-    description: 'Washington Rugby Circle Club practice schedule, training philosophy, and session breakdown.'
+    description: 'Washington Rugby Football Club practice schedule, training philosophy, and session breakdown.'
   });
 
   return (

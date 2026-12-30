@@ -71,7 +71,7 @@ export async function generateMetadata({ params }: PlayerProfilePageProps): Prom
   const description = summaryLine(player);
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [player.name, 'washington rugby', 'wrfc player', positionLabelFor(player)],
     alternates: { canonical: url },

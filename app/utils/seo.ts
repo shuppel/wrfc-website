@@ -135,7 +135,8 @@ export function generateMetadata(pageKey: PageKey): Metadata {
   const url = `https://washingtonrugby.org/${pageKey === 'home' ? '' : pageKey}`;
 
   return {
-    title,
+    // These titles already name the club, so skip the root layout's suffix.
+    title: { absolute: title },
     description,
     keywords,
     openGraph: {
@@ -169,12 +170,15 @@ export function generateSEOMetadata({ title, description, path }: {
   description: string;
   path: string;
 }): Metadata {
+  // Social cards show the title alone, so they carry the full club name. The
+  // <title> tag gets "| WRFC - DC Rugby" from the root layout's template, so
+  // pass a bare title here: no "| WRFC" of its own.
   const fullTitle = `${title} | Washington Rugby Football Club`;
   const url = `https://washingtonrugby.org${path}`;
   const imagePath = '/assets/pictures/wrfc_logo_og.jpg';
   
   return {
-    title: fullTitle,
+    title,
     description,
     openGraph: {
       title: fullTitle,
@@ -223,21 +227,6 @@ export function getStructuredData(pageKey: PageKey, additionalData?: Record<stri
 
   // Add specific structured data based on page type
   switch(pageKey) {
-    case 'schedule':
-      return {
-        ...baseStructuredData,
-        '@type': 'SportsEvent',
-        location: {
-          '@type': 'Place',
-          name: 'Washington DC Area Rugby Fields',
-          address: {
-            '@type': 'PostalAddress',
-            addressLocality: 'Washington',
-            addressRegion: 'DC',
-            addressCountry: 'US'
-          }
-        }
-      };
     case 'players':
       return {
         ...baseStructuredData,
@@ -247,17 +236,6 @@ export function getStructuredData(pageKey: PageKey, additionalData?: Record<stri
           name: 'Rugby'
         },
         member: Array.isArray(additionalData?.players) ? additionalData.players : []
-      };
-    case 'tournaments':
-      return {
-        ...baseStructuredData,
-        '@type': 'Event',
-        eventStatus: 'https://schema.org/EventScheduled',
-        organizer: {
-          '@type': 'SportsOrganization',
-          name: 'Washington Rugby Football Club',
-          url: baseUrl
-        }
       };
     default:
       return baseStructuredData;

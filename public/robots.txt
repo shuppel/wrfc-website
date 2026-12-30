@@ -47,4 +47,4 @@ User-agent: Googlebot-Mobile
 Allow: /
 
 # Sitemap declaration
-Sitemap: https://www.washingtonrugby.org/sitemap.xml
+Sitemap: https://washingtonrugby.org/sitemap.xml

@@ -1,191 +1,59 @@
 import { MetadataRoute } from 'next'
+import { getAllAlumniSlugs } from '@/data/alumni'
+import { getAllBlogSlugs } from '@/data/blog'
+import { cherryBlossomTournaments } from '@/data/cherry-blossom-tournaments'
 import { pastPlayers, squadPlayers } from '@/data/roster'
 
-type ChangeFreq = 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly' | 'never'
+const BASE_URL = 'https://washingtonrugby.org'
+
+// No lastModified, changeFrequency or priority: Google ignores the last two,
+// and stamping every page with the build date teaches it to ignore the first.
+const PAGES = [
+  '',
+  '/dc-rugby',
+  '/faq',
+  '/membership',
+  '/about',
+  '/about/history',
+  '/about/championships',
+  '/about/hall-of-fame',
+  '/about/hall-of-fame/us-eagles',
+  '/about/international-players',
+  '/schedule',
+  '/schedule/practice',
+  '/schedule/game',
+  '/schedule/events',
+  '/tournaments',
+  '/teams',
+  '/teams/coaches',
+  '/teams/players',
+  '/executive-committee',
+  '/alumni',
+  '/alumni/spotlights',
+  '/blog',
+  '/media',
+  '/media/film',
+  '/media/social',
+  '/sponsors',
+  '/donate',
+  '/shop',
+  '/contact',
+  '/local',
+  '/local/capitol-hill',
+  '/local/georgetown',
+  '/privacy',
+  '/terms',
+]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://washingtonrugby.org'
-  
-  // Main pages
-  const mainRoutes: MetadataRoute.Sitemap = [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'daily' as ChangeFreq,
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/dc-rugby`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as ChangeFreq,
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/faq`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/about`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/schedule`,
-      lastModified: new Date(),
-      changeFrequency: 'daily' as ChangeFreq,
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/schedule/practice`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as ChangeFreq,
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/schedule/game`,
-      lastModified: new Date(),
-      changeFrequency: 'daily' as ChangeFreq,
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/schedule/events`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/tournaments`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as ChangeFreq,
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/membership`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/sponsors`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/media`,
-      lastModified: new Date(),
-      changeFrequency: 'daily' as ChangeFreq,
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/blog`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as ChangeFreq,
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/alumni`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/alumni/spotlights`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/teams`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as ChangeFreq,
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/teams/coaches`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/teams/players`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as ChangeFreq,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/executive-committee`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/privacy`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly' as ChangeFreq,
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/terms`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly' as ChangeFreq,
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/local`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/local/capitol-hill`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/local/georgetown`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.7,
-    },
-  ]
+  // 2023 has a page but no entry in the tournament data.
+  const tournamentYears = [...cherryBlossomTournaments.map(t => t.year), 2023]
 
-  // Tournament pages (dynamic)
-  const tournamentYears = ['2023', '2024', '2025']
-  const tournamentRoutes = tournamentYears.map(year => ({
-    url: `${baseUrl}/tournaments/cherry-blossom/${year}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as ChangeFreq,
-    priority: 0.7,
-  }))
-
-  // Player profile pages. The current squad ranks above previous players: both
-  // stay indexed, but a page for someone playing this season is the one worth
-  // crawling first.
-  const playerRoutes = [
-    ...squadPlayers.map(player => ({
-      url: `${baseUrl}/teams/players/${player.slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as ChangeFreq,
-      priority: 0.6,
-    })),
-    ...pastPlayers.map(player => ({
-      url: `${baseUrl}/teams/players/${player.slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly' as ChangeFreq,
-      priority: 0.4,
-    })),
-  ]
-
-  return [...mainRoutes, ...tournamentRoutes, ...playerRoutes]
-} 
+  return [
+    ...PAGES,
+    ...tournamentYears.map(year => `/tournaments/cherry-blossom/${year}`),
+    ...getAllBlogSlugs().map(slug => `/blog/${slug}`),
+    ...getAllAlumniSlugs().map(slug => `/alumni/spotlights/${slug}`),
+    ...[...squadPlayers, ...pastPlayers].map(player => `/teams/players/${player.slug}`),
+  ].map(path => ({ url: `${BASE_URL}${path}` }))
+}

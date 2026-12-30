@@ -7,7 +7,7 @@ import { User, Circle, Calendar } from "@phosphor-icons/react/dist/ssr"
 
 export const metadata: Metadata = generateSEOMetadata({
   title: 'Schedule',
-  description: 'Washington Rugby Circle Club schedule hub - practice times, game fixtures, events, and tournaments. Find all upcoming activities and training sessions.',
+  description: 'Washington Rugby Football Club schedule: practice times, match fixtures, events and tournaments in and around Washington, DC.',
   path: '/schedule'
 })
 
@@ -15,7 +15,7 @@ export default function SchedulePage() {
   const structuredData = getStructuredData('schedule', {
     '@type': 'WebPage',
     name: 'Schedule - WRFC',
-    description: 'Washington Rugby Circle Club schedule hub - practice times, game fixtures, and events.'
+    description: 'Washington Rugby Football Club schedule hub - practice times, game fixtures, and events.'
   });
 
   const scheduleLinks = [

@@ -29,8 +29,9 @@ export async function generateMetadata({ params }: AlumniSpotlightPageProps): Pr
   const { name, yearsPlayed } = spotlight;
 
   return {
-    title: `${name} | WRFC Alumni Spotlight`,
+    title: `${name}, Alumni Spotlight`,
     description: `Alumni Spotlight: ${name} (${yearsPlayed}) - Read about their journey with Washington Rugby Football Club and beyond.`,
+    alternates: { canonical: `https://washingtonrugby.org/alumni/spotlights/${params.slug}` },
     openGraph: {
       title: `${name} | Washington Rugby Football Club Alumni`,
       description: `Alumni Spotlight featuring ${name}`,

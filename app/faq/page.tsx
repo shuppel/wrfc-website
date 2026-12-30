@@ -5,7 +5,7 @@ import { ArrowRight } from '@phosphor-icons/react/dist/ssr'
 import { clubPillars, clubPrinciples } from '@/data/club-identity'
 
 export const metadata = generateSEOMetadata({
-  title: 'Frequently Asked Questions',
+  title: 'FAQ: Joining, Costs & Practice',
   description:
     'Direct answers about Washington Rugby Football Club: who we are, where and when we train, what it costs, whether beginners are welcome, who coaches the club, and how WRFC compares to other rugby options in the DC area.',
   path: '/faq'

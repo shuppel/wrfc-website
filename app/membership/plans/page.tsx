@@ -5,8 +5,9 @@ import { getAllMembershipPlans } from '@/data/membership';
 import { BreadcrumbJsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'Membership Plans | Washington Rugby Football Club',
+  title: 'Membership Plans',
   description: 'Explore Washington Rugby Football Club membership options and join our team. Player, social, and supporter memberships available.',
+  alternates: { canonical: 'https://washingtonrugby.org/membership/plans' },
 };
 
 export default function MembershipPlansPage() {
