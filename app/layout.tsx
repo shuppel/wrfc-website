@@ -8,6 +8,7 @@ import './globals.css'
 import { Inter } from 'next/font/google'
 import { Bebas_Neue, Titillium_Web, Quantico } from 'next/font/google'
 import { OrganizationJsonLd, WebsiteJsonLd } from '../components/JsonLd'
+import GoogleAdsTag from '../components/GoogleAdsTag'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const bebasNeue = Bebas_Neue({ 
@@ -134,6 +135,7 @@ export default function RootLayout({
       <head>
         <OrganizationJsonLd />
         <WebsiteJsonLd />
+        <GoogleAdsTag />
         <script async src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script>
       </head>
       <body className={`${inter.variable} ${bebasNeue.variable} ${titilliumWeb.variable} ${quantico.variable} font-sans min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 flex flex-col`}>

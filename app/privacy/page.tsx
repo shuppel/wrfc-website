@@ -1,3 +1,4 @@
+import { GOOGLE_ADS } from '@/data/google-ads'
 import { Metadata } from 'next'
 import { generateSEOMetadata } from '../utils/seo'
 
@@ -85,6 +86,7 @@ export default function PrivacyPage() {
               <p className="text-gray-700 dark:text-white">
                 Our website may use cookies and similar tracking technologies to enhance your browsing 
                 experience. You can control cookie settings through your browser preferences.
+                {GOOGLE_ADS.tagId && ' If you arrive from one of our Google ads, Google may set a cookie that tells us whether the ad led to a completed join form.'}
               </p>
             </section>
 
