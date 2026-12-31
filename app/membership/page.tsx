@@ -45,10 +45,12 @@ export default function MembershipPage() {
             New to rugby or new to DC, send us your details and we&apos;ll tell you where and when to come to a practice. No experience needed.
           </p>
           
-          <JoinForm />
+          <div className="mb-12">
+            <JoinForm />
+          </div>
 
           {/* Discord Community Section */}
-          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-gray-800 dark:to-gray-700 rounded-xl p-8 text-center mt-12">
+          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-gray-800 dark:to-gray-700 rounded-xl p-8 text-center mb-12">
             <h2 className="text-2xl font-bold mb-4">Join Our Community</h2>
             <p className="text-lg mb-6 text-gray-700 dark:text-white">
               New players: Connect with the team, get practice updates, and ask questions in our Discord server!
