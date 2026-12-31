@@ -90,9 +90,11 @@ export default function Home() {
             <h1 className="font-heading text-[25vw] font-extrabold leading-[.86] sm:text-[8.5rem] md:text-[10rem] lg:text-[clamp(7rem,12.5vw,13rem)]">
               Washington Rugby
             </h1>
+            <p className="mt-3 font-heading text-[2.6rem] font-extrabold leading-none md:text-6xl lg:mt-6">Honor. Family. Rugby.</p>
+            <p className="mt-2 max-w-md text-lg font-medium leading-snug md:text-2xl">D1/D3 rugby. Capitol Region based, originated in the heart of DC.</p>
           </div>
           <div className="jersey-stripes lg:hidden" aria-hidden="true" />
-          <div className="relative h-[19rem] sm:h-[26rem] lg:h-[min(44rem,calc(100vh-13rem))]">
+          <div className="relative h-[15rem] sm:h-[26rem] lg:h-[min(44rem,calc(100vh-13rem))]">
             <Image
               src="/assets/pictures/2025_irish_zach.jpg"
               alt="A Washington player driving through two tacklers"
