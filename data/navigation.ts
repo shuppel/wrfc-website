@@ -71,8 +71,10 @@ export const navSections: NavSection[] = [
 
 export const PAY_DUES_URL = 'https://www.zeffy.com/en-US/ticketing/wrfc-player-dues';
 
+export const payDues: NavItem = { label: 'Pay dues', href: PAY_DUES_URL, external: true };
+
 export const utilityLinks: NavItem[] = [
-  { label: 'Pay dues', href: PAY_DUES_URL, external: true },
+  payDues,
   { label: 'Shop', href: '/shop' },
   { label: 'Donate', href: '/donate' },
   { label: 'Contact', href: '/contact' },

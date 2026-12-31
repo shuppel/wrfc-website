@@ -7,9 +7,12 @@ import { CaretDown } from '@phosphor-icons/react'
 import Logo from '../Logo'
 import NavAnchor from './NavAnchor'
 import { ThemeToggle } from '../ThemeToggle'
-import { navSections, utilityLinks } from '@/data/navigation'
+import { navSections, payDues, utilityLinks } from '@/data/navigation'
 
 const focusRing = 'focus:outline-none focus-visible:ring-2 focus-visible:ring-white'
+
+// Pay dues gets its own button in the bar, so it isn't repeated beside it
+const secondaryLinks = utilityLinks.filter((item) => item !== payDues)
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -90,25 +93,29 @@ export default function Header() {
         </nav>
 
         <div className="hidden items-center gap-4 lg:flex">
-          {utilityLinks.map((item) => (
-            <NavAnchor key={item.href} item={item} className={`hidden rounded font-sans text-sm font-semibold hover:underline xl:block ${item.label === 'Pay dues' ? '!block' : ''} ${focusRing}`} />
+          {secondaryLinks.map((item) => (
+            <NavAnchor key={item.href} item={item} className={`hidden rounded font-sans text-sm font-semibold hover:underline xl:block ${focusRing}`} />
           ))}
           <ThemeToggle />
+          <NavAnchor item={payDues} className={`flex h-12 items-center bg-white px-5 font-heading text-2xl font-extrabold text-wrfc-blue hover:bg-wrfc-navy hover:text-white ${focusRing}`} />
           <Link href="/membership" className={`flex h-12 items-center bg-wrfc-red px-6 font-heading text-2xl font-extrabold hover:bg-white hover:text-wrfc-red ${focusRing}`}>
             Join
           </Link>
         </div>
 
         {/* Mobile */}
-        <button
-          type="button"
-          className={`min-h-[44px] rounded px-2 text-lg font-semibold lg:hidden ${focusRing}`}
-          aria-expanded={isMenuOpen}
-          aria-controls="mobile-menu"
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
-        >
-          {isMenuOpen ? 'Close' : 'Menu'}
-        </button>
+        <div className="flex items-center gap-3 lg:hidden">
+          <NavAnchor item={payDues} className={`flex h-11 items-center bg-white px-4 font-heading text-2xl font-extrabold text-wrfc-blue ${focusRing}`} />
+          <button
+            type="button"
+            className={`min-h-[44px] rounded px-2 text-lg font-semibold ${focusRing}`}
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-menu"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+          >
+            {isMenuOpen ? 'Close' : 'Menu'}
+          </button>
+        </div>
       </div>
 
       {isMenuOpen && (

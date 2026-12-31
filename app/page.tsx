@@ -43,7 +43,6 @@ const QUICK_LINKS: NavItem[] = [
   { label: 'Fixtures and results', href: '/schedule/game' },
   { label: 'Players', href: '/teams/players' },
   { label: 'Club history', href: '/about/history' },
-  { label: 'Pay dues', href: PAY_DUES_URL, external: true },
   { label: 'Donate', href: '/donate' },
 ]
 
@@ -104,12 +103,22 @@ export default function Home() {
             />
           </div>
         </div>
-        <a
-          href="#join"
-          className="flex min-h-[3.75rem] items-center justify-center bg-wrfc-red font-heading text-3xl font-extrabold hover:bg-white hover:text-wrfc-red focus:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white"
-        >
-          Come to a practice
-        </a>
+        <div className="grid grid-cols-[3fr_2fr] font-heading text-3xl font-extrabold md:grid-cols-2 md:text-4xl">
+          <a
+            href="#join"
+            className="flex min-h-[4.5rem] items-center justify-center bg-wrfc-red px-2 text-center hover:bg-wrfc-navy focus:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-white"
+          >
+            Come to a practice
+          </a>
+          <a
+            href={PAY_DUES_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex min-h-[4.5rem] items-center justify-center bg-white px-2 text-center text-wrfc-blue hover:bg-wrfc-navy hover:text-white focus:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-wrfc-blue"
+          >
+            Pay dues
+          </a>
+        </div>
         <div className="container mx-auto grid gap-10 px-5 py-14 lg:grid-cols-2 lg:gap-16 lg:py-20">
           <div>
             <h2 className="font-heading text-5xl font-extrabold leading-[.9] md:text-7xl">
