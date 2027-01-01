@@ -4,12 +4,10 @@ import { BreadcrumbJsonLd } from '../components/JsonLd'
 import { generateMetadata, getStructuredData } from './utils/seo'
 import JsonLd from '../components/JsonLd'
 import EventFeed from '@/components/feature/promotion/EventFeed'
+import JoinForm from '@/components/feature/membership/JoinForm'
 import NavAnchor from '@/components/layout/NavAnchor'
 import { getCurrentTournament } from '@/data/cherry-blossom-tournaments'
 import { PAY_DUES_URL, type NavItem } from '@/data/navigation'
-
-const JOIN_FORM_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLSfrwiFB_oUzIvE8UHwtv9lz9JAACoPjDpWJ2LCo4xq_P01Atg/viewform'
 
 const WEEK = [
   { day: 'Tue', what: 'Practice' },
@@ -202,20 +200,9 @@ export default function Home() {
             internationally. Turning up knowing nobody is the ordinary way to join. Fill in the form and someone will be
             in touch before the next session.
           </p>
-          <iframe
-            src={`${JOIN_FORM_URL}?embedded=true`}
-            className="h-[600px] w-full max-w-4xl bg-white md:h-[800px] lg:h-[1000px]"
-            loading="lazy"
-            title="WRFC Membership Form"
-          >
-            Loading…
-          </iframe>
-          <p className="mt-4 text-base md:text-base">
-            Having trouble viewing the form?{' '}
-            <a href={JOIN_FORM_URL} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
-              Open it in a new tab
-            </a>
-          </p>
+          <div className="max-w-4xl">
+            <JoinForm />
+          </div>
         </div>
       </section>
     </div>

@@ -192,11 +192,6 @@ export function WebsiteJsonLd() {
           url: 'https://washingtonrugby.org',
           name: 'Washington Rugby Football Club',
           description: 'Official website of the Washington Rugby Football Club (WRFC)',
-          potentialAction: {
-            '@type': 'SearchAction',
-            target: 'https://washingtonrugby.org/search?q={search_term_string}',
-            'query-input': 'required name=search_term_string',
-          },
         }),
       }}
     />

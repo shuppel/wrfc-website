@@ -3,7 +3,7 @@ import { generateSEOMetadata, getStructuredData } from '@/app/utils/seo';
 import SocialMediaContent from './SocialMediaContent';
 
 export const metadata: Metadata = generateSEOMetadata({
-  title: 'Social Media | WRFC',
+  title: 'Social Media',
   description: 'Follow Washington Rugby Football Club on Instagram and Facebook for real-time updates, match coverage, and behind-the-scenes content from Washington Rugby Football Club, founded 1963.',
   path: '/media/social',
 });

@@ -12,7 +12,7 @@ const SEASON = 'Fall 2026';
 const summary = summarise(squadPlayers);
 
 export const metadata: Metadata = {
-  title: `${SEASON} Squad | Washington Rugby Football Club`,
+  title: `${SEASON} Squad`,
   description: `The ${SEASON} Washington Rugby Football Club senior squad — ${summary.total} players, six of them called into the 2026 Capital Selects. Browse the roster by position and experience, and open any player's profile.`,
   keywords: [
     'washington rugby roster',

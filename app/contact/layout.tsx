@@ -1,5 +1,4 @@
 import { generateMetadata } from '../utils/seo';
-import { WebsiteJsonLd, OrganizationJsonLd } from '../../components/JsonLd';
 import { Metadata } from 'next';
 
 // Enhanced metadata with additional SEO properties
@@ -17,10 +16,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     }
   },
-  verification: {
-    google: 'verification_token',  // Replace with actual Google verification token
-    yandex: 'verification_token',  // Replace with actual Yandex verification token if needed
-  },
   alternates: {
     canonical: 'https://washingtonrugby.org/contact',
     languages: {
@@ -36,11 +31,6 @@ export default function ContactLayout({
 }) {
   return (
     <>
-      {/* Global JSON-LD for the website and organization */}
-      <WebsiteJsonLd />
-      <OrganizationJsonLd />
-      
-      {/* Main content */}
       <div itemScope itemType="https://schema.org/ContactPage">
         {children}
       </div>

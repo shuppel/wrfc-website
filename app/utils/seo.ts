@@ -29,99 +29,85 @@ const pageSEOConfig: Record<PageKey, PageSEOData> = {
     title: 'Washington Rugby Football Club | DC\'s Oldest Rugby Club, Founded 1963',
     description: 'Washington Rugby Football Club is the oldest rugby club in Washington, DC, founded in 1963. Men\'s D1, D3 and social sides, coached by two USA Eagles internationals, practising Tuesdays and Thursdays with matches on Saturdays across fall and spring 15s, winter workouts and summer 7s. No experience required.',
     keywords: ['dc rugby', 'dc rugby club', 'dc rugby team', 'washington dc rugby', 'rugby dc', 'mens rugby dc', 'mens rugby washington', 'club mens rugby', 'washington rugby', 'rugby union', 'wrfc', 'join rugby team', 'mens rugby team dc', 'washington mens rugby', 'dc mens rugby club', 'how to join a rugby club in dc', 'rugby for beginners dc', 'adult rugby dc'],
-    imagePath: '/assets/pictures/huddle_2025_irish.jpg',
-    imageAlt: 'WRFC Men\'s Rugby Team Huddle'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   about: {
     title: 'About WRFC | DC Rugby History & Tradition Since 1963',
     description: 'Washington Rugby Football Club was founded in February 1963, making it the oldest rugby club in the nation\'s capital. Founding member of the USA Rugby Super League in 1997, founder of Washington DC Youth Rugby in 2004, and host of the Cherry Blossom Tournament since 1968.',
     keywords: ['wrfc history', 'washington rugby history', 'dc rugby tradition', 'dc rugby history', 'rugby club history', 'dc rugby club history', 'oldest rugby club in dc'],
-    imagePath: '/assets/pictures/team_photo.jpg',
-    imageAlt: 'WRFC Team Photo'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   players: {
     title: 'WRFC Team Players | Meet Our Players',
     description: 'Meet the Washington Rugby Football Club players and coaching staff. View individual player profiles and team information.',
     keywords: ['wrfc players', 'washington rugby team', 'rugby players', 'dc rugby players', 'player profiles'],
-    imagePath: '/assets/pictures/team_roster.jpg',
-    imageAlt: 'WRFC Players'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   schedule: {
     title: 'WRFC Match Schedule | Upcoming Games & Events',
     description: 'View Washington Rugby Football Club\'s match schedule, upcoming games, and rugby events in the DC area.',
     keywords: ['rugby schedule', 'dc rugby matches', 'rugby games dc', 'wrfc calendar'],
-    imagePath: '/assets/pictures/match_action.jpg',
-    imageAlt: 'WRFC Match Action'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   'practice-schedule': {
     title: 'WRFC Practice Schedule | Training Times & Philosophy',
     description: 'View Washington Rugby Football Club practice schedule, training philosophy, and detailed session breakdown. Join our regular training sessions.',
     keywords: ['rugby practice', 'training schedule', 'wrfc practice', 'rugby training dc', 'practice times'],
-    imagePath: '/assets/pictures/team_practice.jpg',
-    imageAlt: 'WRFC Practice Session'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   'game-schedule': {
     title: 'WRFC Game Schedule | Match Fixtures & Results',
     description: 'View Washington Rugby Football Club game schedule, upcoming fixtures, and match results for the current season.',
     keywords: ['rugby games', 'match schedule', 'wrfc fixtures', 'rugby matches dc', 'game results'],
-    imagePath: '/assets/pictures/match_action.jpg',
-    imageAlt: 'WRFC Match Action'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   events: {
     title: 'WRFC Events & Tournaments | Annual Calendar',
     description: 'Explore WRFC annual events including 30 Under 30, Cherry Blossom Tournament, banquets, and international tours.',
     keywords: ['rugby events', 'wrfc tournaments', 'cherry blossom', 'rugby banquet', 'rugby tour'],
-    imagePath: '/assets/pictures/tournament_action.jpg',
-    imageAlt: 'WRFC Events and Tournaments'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   tournaments: {
     title: 'Rugby Tournaments | WRFC Events & Championships',
     description: 'Washington Rugby Football Club has hosted the Cherry Blossom Tournament every spring since 1968. See the current edition, past results and archives from previous years.',
     keywords: ['rugby tournaments dc', 'cherry blossom rugby', 'cherry blossom tournament', 'rugby championships', 'wrfc tournaments', 'spring rugby tournament east coast'],
-    imagePath: '/assets/pictures/tournament_action.jpg',
-    imageAlt: 'WRFC Tournament Action'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   membership: {
     title: 'Join DC Rugby | WRFC Membership & How to Get Started',
     description: 'How to join Washington Rugby Football Club: get in touch, come to a session, no experience or kit required. What your first practice looks like, how membership works, and who to contact.',
     keywords: ['join rugby club', 'rugby membership', 'wrfc registration', 'dc rugby join', 'join dc rugby', 'dc rugby membership', 'how to join a rugby club in dc', 'rugby for beginners dc', 'play rugby with no experience'],
-    imagePath: '/assets/pictures/team_practice.jpg',
-    imageAlt: 'WRFC Team Practice'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   sponsors: {
     title: 'WRFC Sponsors | Support Washington Rugby',
     description: 'Meet our valued sponsors and learn how to support Washington Rugby Football Club. Partnership opportunities available.',
     keywords: ['rugby sponsors', 'wrfc partners', 'rugby sponsorship', 'support rugby dc'],
-    imagePath: '/assets/pictures/sponsor_banner.jpg',
-    imageAlt: 'WRFC Sponsors'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   contact: {
     title: 'Contact WRFC | Get in Touch',
     description: 'Contact Washington Rugby Football Club. Reach out about joining, sponsorship, or general inquiries.',
     keywords: ['contact wrfc', 'rugby club contact', 'dc rugby contact', 'rugby information'],
-    imagePath: '/assets/pictures/club_house.jpg',
-    imageAlt: 'WRFC Contact'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   media: {
     title: 'WRFC Media | Photos, Videos & News',
     description: 'Browse Washington Rugby Football Club media gallery, news updates, match highlights, and photo collections.',
     keywords: ['rugby photos', 'wrfc media', 'rugby videos', 'dc rugby news'],
-    imagePath: '/assets/pictures/media_gallery.jpg',
-    imageAlt: 'WRFC Media Gallery'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   blog: {
     title: 'Blog | WRFC News & Updates',
     description: 'Read the latest news, match reports, and updates from Washington Rugby Football Club. Stay informed about club activities, player features, and tournament coverage.',
     keywords: ['WRFC blog', 'rugby news', 'Washington rugby updates', 'match reports', 'rugby articles'],
-    imagePath: '/assets/pictures/blog_hero.jpg',
-    imageAlt: 'WRFC Blog'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   },
   donate: {
     title: 'Donate to WRFC | Support Washington Rugby',
     description: 'Support Washington Rugby Football Club with a tax-deductible donation. Help us continue our legacy of rugby excellence in DC and grow the sport in our community.',
     keywords: ['donate rugby', 'support wrfc', 'rugby donation', 'dc rugby support', 'nonprofit rugby', 'rugby fundraising'],
-    imagePath: '/assets/pictures/huddle_2025_irish.jpg',
-    imageAlt: 'Support WRFC'
+    imagePath: '/assets/pictures/wrfc-share.jpg'
   }
 };
 
@@ -135,7 +121,8 @@ export function generateMetadata(pageKey: PageKey): Metadata {
   const url = `https://washingtonrugby.org/${pageKey === 'home' ? '' : pageKey}`;
 
   return {
-    title,
+    // These titles already name the club, so skip the root layout's suffix.
+    title: { absolute: title },
     description,
     keywords,
     openGraph: {
@@ -169,12 +156,15 @@ export function generateSEOMetadata({ title, description, path }: {
   description: string;
   path: string;
 }): Metadata {
+  // Social cards show the title alone, so they carry the full club name. The
+  // <title> tag gets "| WRFC - DC Rugby" from the root layout's template, so
+  // pass a bare title here: no "| WRFC" of its own.
   const fullTitle = `${title} | Washington Rugby Football Club`;
   const url = `https://washingtonrugby.org${path}`;
-  const imagePath = '/assets/pictures/wrfc_logo_og.jpg';
+  const imagePath = '/assets/pictures/wrfc-share.jpg';
   
   return {
-    title: fullTitle,
+    title,
     description,
     openGraph: {
       title: fullTitle,
@@ -223,21 +213,6 @@ export function getStructuredData(pageKey: PageKey, additionalData?: Record<stri
 
   // Add specific structured data based on page type
   switch(pageKey) {
-    case 'schedule':
-      return {
-        ...baseStructuredData,
-        '@type': 'SportsEvent',
-        location: {
-          '@type': 'Place',
-          name: 'Washington DC Area Rugby Fields',
-          address: {
-            '@type': 'PostalAddress',
-            addressLocality: 'Washington',
-            addressRegion: 'DC',
-            addressCountry: 'US'
-          }
-        }
-      };
     case 'players':
       return {
         ...baseStructuredData,
@@ -247,17 +222,6 @@ export function getStructuredData(pageKey: PageKey, additionalData?: Record<stri
           name: 'Rugby'
         },
         member: Array.isArray(additionalData?.players) ? additionalData.players : []
-      };
-    case 'tournaments':
-      return {
-        ...baseStructuredData,
-        '@type': 'Event',
-        eventStatus: 'https://schema.org/EventScheduled',
-        organizer: {
-          '@type': 'SportsOrganization',
-          name: 'Washington Rugby Football Club',
-          url: baseUrl
-        }
       };
     default:
       return baseStructuredData;

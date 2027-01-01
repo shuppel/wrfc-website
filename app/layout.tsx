@@ -7,6 +7,7 @@ import { ThemeProvider } from '../contexts/ThemeContext'
 import './globals.css'
 import { Barlow, Saira_Extra_Condensed } from 'next/font/google'
 import { OrganizationJsonLd, WebsiteJsonLd } from '../components/JsonLd'
+import GoogleAdsTag from '../components/GoogleAdsTag'
 
 const barlow = Barlow({
   weight: ['400', '500', '600', '700'],
@@ -129,6 +130,7 @@ export default function RootLayout({
       <head>
         <OrganizationJsonLd />
         <WebsiteJsonLd />
+        <GoogleAdsTag />
         <script async src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script>
       </head>
       <body className={`${barlow.variable} ${saira.variable} font-sans min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 flex flex-col`}>
