@@ -29,7 +29,7 @@ export const alumniSpotlights: AlumniSpotlight[] = [
       <p>Dan Lyle's impact on WRFC and American rugby continues to inspire current and future generations of players. His dedication to excellence both on and off the field exemplifies the values that WRFC strives to instill in all its members.</p>
     `,
     quote: "Playing for WRFC was foundational to my development as both a player and a leader. The club's commitment to excellence and brotherhood shaped my entire rugby career.",
-    featuredImage: '/assets/pictures/team_photo.jpg',
+    featuredImage: '/assets/pictures/turkscaicosdc2025.png',
     publishDate: '2024-03-15',
     featured: true
   }

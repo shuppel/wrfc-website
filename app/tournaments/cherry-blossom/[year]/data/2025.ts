@@ -39,7 +39,7 @@ export const tournament2025 = {
       logo: '/assets/sponsors/matets-kitchen-logo.jpg'
     }
   ],
-  coverImage: '/assets/pictures/tournament_banner_watercolor.png',
+  coverImage: '/assets/art/tournament_banner_watercolor.png',
   galleryImages: [
     '/assets/pictures/2022_d2_champs.png',
     '/assets/pictures/gareth_wrfc_2024.png'

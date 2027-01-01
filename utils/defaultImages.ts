@@ -1,6 +1,6 @@
 // Base64 encoded default images will be added here
 export const DEFAULT_IMAGES = {
-  WRFC_LOGO: '/logos/wrfc_logo.png',
+  WRFC_LOGO: '/logos/wrfc-crest.png',
   DEFAULT_TEAM: '/logos/mys-team.png'
 }
 
@@ -10,7 +10,7 @@ export const DEFAULT_IMAGES = {
 // 3. Update the team data in types/game.ts to reference the logo
 
 export const TEAM_LOGOS = {
-  'washington-rfc': '/logos/wrfc_logo.png',
+  'washington-rfc': '/logos/wrfc-crest.png',
   'san-diego-legion': '/logos/sd-legion.png',
   'chicago-hounds': '/logos/chicago-hounds.png',
   'anthem-carolina': '/logos/anthem-carolina.png'

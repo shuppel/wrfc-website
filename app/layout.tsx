@@ -5,25 +5,18 @@ import Footer from '../components/layout/Footer'
 import ArticleDrawerWrapper from '../components/layout/ArticleDrawerWrapper'
 import { ThemeProvider } from '../contexts/ThemeContext'
 import './globals.css'
-import { Inter } from 'next/font/google'
-import { Bebas_Neue, Titillium_Web, Quantico } from 'next/font/google'
+import { Barlow, Saira_Extra_Condensed } from 'next/font/google'
 import { OrganizationJsonLd, WebsiteJsonLd } from '../components/JsonLd'
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
-const bebasNeue = Bebas_Neue({ 
-  weight: '400',
+const barlow = Barlow({
+  weight: ['400', '500', '600', '700'],
   subsets: ['latin'],
-  variable: '--font-bebas-neue',
+  variable: '--font-barlow',
 })
-const titilliumWeb = Titillium_Web({
-  weight: ['400', '600', '700'],
+const saira = Saira_Extra_Condensed({
+  weight: ['600', '700', '800'],
   subsets: ['latin'],
-  variable: '--font-titillium-web',
-})
-const quantico = Quantico({
-  weight: ['400', '700'],
-  subsets: ['latin'],
-  variable: '--font-quantico',
+  variable: '--font-saira',
 })
 
 export const metadata: Metadata = {
@@ -70,7 +63,7 @@ export const metadata: Metadata = {
     description: 'DC\'s oldest rugby club, founded 1963. D1, D3 and social sides, coached by two USA Eagles internationals, and the club that founded Washington DC Youth Rugby. New players welcome.',
     images: [
       {
-        url: '/logos/wrfc_logo.png',
+        url: '/logos/wrfc-crest.png',
         width: 1200,
         height: 630,
         alt: 'Washington Rugby Football Club - DC\'s First Rugby Club',
@@ -81,7 +74,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Washington Rugby Football Club | DC\'s Oldest Rugby Club, Founded 1963',
     description: 'DC\'s oldest rugby club, founded 1963. D1, D3 and social sides, coached by two USA Eagles internationals, and the club that founded Washington DC Youth Rugby. New players welcome.',
-    images: ['/logos/wrfc_logo.png'],
+    images: ['/logos/wrfc-crest.png'],
     creator: '@WRFC_DC',
     site: '@WRFC_DC',
   },
@@ -89,33 +82,35 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: '/logos/favicon.ico',
+        url: '/logos/favicon.ico?v=2',
         sizes: 'any',
         type: 'image/x-icon',
       },
       {
-        url: '/logos/icon.png',
+        url: '/logos/icon-32x32.png?v=2',
         sizes: '32x32',
+        type: 'image/png',
+      },
+      {
+        url: '/logos/icon-192x192.png?v=2',
+        sizes: '192x192',
         type: 'image/png',
       }
     ],
     apple: {
-      url: '/logos/apple-icon.png',
+      url: '/logos/apple-icon.png?v=2',
       sizes: '180x180',
       type: 'image/png',
     },
     other: [
       {
         rel: 'mask-icon',
-        url: '/logos/icon.png',
-        color: '#003366',
+        url: '/logos/icon.png?v=2',
+        color: '#0000CC',
       }
     ],
   },
   category: 'sports',
-  verification: {
-    google: 'YOUR-GOOGLE-VERIFICATION-ID', // You'll need to add this
-  },
   other: {
     'geo.region': 'US-DC',
     'geo.placename': 'Washington',
@@ -136,11 +131,11 @@ export default function RootLayout({
         <WebsiteJsonLd />
         <script async src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script>
       </head>
-      <body className={`${inter.variable} ${bebasNeue.variable} ${titilliumWeb.variable} ${quantico.variable} font-sans min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 flex flex-col`}>
+      <body className={`${barlow.variable} ${saira.variable} font-sans min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 flex flex-col`}>
         <meta name="application-name" content="Washington Rugby Football Club" />
         <ThemeProvider>
           <Header />
-          <main className="flex-grow pt-24">
+          <main className="flex-grow pt-20">
             {children}
           </main>
           <Footer />

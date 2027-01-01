@@ -38,8 +38,8 @@ const tournaments: Tournament[] = [
     name: 'Cherry Blossom Tournament',
     date: 'Spring 2027 - date to be announced',
     location: 'Washington, DC area - venue to be announced',
-    coverImage: '/assets/pictures/138A4076.jpg',
-    description: '59th Annual Cherry Blossom Tournament. Washington Rugby has run this tournament every spring since 1968. Registration typically opens in December; returning teams are notified first.',
+    coverImage: '/assets/pictures/2025_irish_ox.jpg',
+    description: '59th Annual Cherry Blossom Tournament. Washington Rugby has run this tournament every spring since 1968. Registration is not open yet; returning teams are notified first.',
     divisions: [
       {
         id: 'club-2027',
@@ -86,7 +86,7 @@ const tournaments: Tournament[] = [
     name: 'Cherry Blossom Tournament',
     date: 'April 11, 2026',
     location: '22006 James Monroe Highway, Aldie, VA 20105',
-    coverImage: '/assets/pictures/138A4076.jpg',
+    coverImage: '/assets/pictures/2025_irish_ox.jpg',
     description: '58th Annual Cherry Blossom Tournament in Aldie, VA. Washington Rugby won the Men\'s Club Bracket over Fayetteville RFC.',
     divisions: [
       {
@@ -436,8 +436,8 @@ export default async function TournamentsPage() {
                       .slice(0, 3)
                       .map(tournament => (
                         <Link
-                          key={tournament.id}
-                          href={`/tournaments/${tournament.id}`}
+                          key={`${tournament.id}-${tournament.year}`}
+                          href={tournament.id === 'cherry-blossom' ? `/tournaments/cherry-blossom/${tournament.year}` : `/tournaments/${tournament.id}`}
                           className="group"
                         >
                           <Card className="overflow-hidden hover:shadow-xl transition-shadow bg-white dark:bg-gray-900">
@@ -477,8 +477,8 @@ export default async function TournamentsPage() {
                         .filter(t => t.status === 'past' && t.year === year)
                         .map(tournament => (
                           <Link
-                            key={tournament.id}
-                            href={`/tournaments/${tournament.id}`}
+                            key={`${tournament.id}-${tournament.year}`}
+                            href={tournament.id === 'cherry-blossom' ? `/tournaments/cherry-blossom/${tournament.year}` : `/tournaments/${tournament.id}`}
                             className="group"
                           >
                             <Card className="overflow-hidden hover:shadow-xl transition-shadow bg-white dark:bg-gray-900">

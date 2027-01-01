@@ -56,7 +56,7 @@ export function OrganizationJsonLd() {
     name: 'Washington Rugby Football Club',
     alternateName: ['WRFC', 'Washington RFC', 'Washington Rugby'],
     url: 'https://washingtonrugby.org',
-    logo: 'https://washingtonrugby.org/logos/wrfc_logo.png',
+    logo: 'https://washingtonrugby.org/logos/wrfc-crest.png',
     slogan: 'Rugby in the nation\'s capital since 1963',
     sameAs: [
       'https://www.facebook.com/WashingtonRugbyFootballClub/',
@@ -320,7 +320,7 @@ export function ArticleJsonLd({
             name: 'Washington Rugby Football Club',
             logo: {
               '@type': 'ImageObject',
-              url: 'https://washingtonrugby.org/logos/wrfc_logo.png',
+              url: 'https://washingtonrugby.org/logos/wrfc-crest.png',
             },
           },
         }),

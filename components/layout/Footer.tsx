@@ -1,130 +1,59 @@
 import Link from 'next/link'
-import Image from 'next/image'
+import Logo from '../Logo'
+import NavAnchor from './NavAnchor'
+import { navSections, utilityLinks } from '@/data/navigation'
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-gradient-to-b from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-950 border-t border-gray-200 dark:border-gray-800">
-      <div className="container mx-auto px-4 py-16">
-        {/* Main Footer Content */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-8">
-          {/* Club Info */}
-          <div className="space-y-6">
-            <div className="flex items-center space-x-3">
-              <div className="relative w-16 h-16">
-                <Image
-                  src="/logos/wrfc_logo.png"
-                  alt="WRFC Logo"
-                  fill
-                  className="object-contain"
-                />
-              </div>
-              <div>
-                <h3 className="text-2xl font-bold font-nasalization bg-gradient-to-r from-blue-900 to-blue-700 dark:from-blue-500 dark:to-blue-300 bg-clip-text text-transparent">
-                  WRFC
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-100">Est. 1963</p>
-              </div>
-            </div>
-            <p className="text-gray-700 dark:text-white font-jetbrains text-sm leading-relaxed">
-              Washington Rugby Football Club<br />
-              Tradition. Excellence. Community.
-            </p>
+    <footer className="w-full bg-wrfc-navy text-white">
+      <div className="jersey-stripes" aria-hidden="true" />
+      <div className="container mx-auto px-5 py-14">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
+          <div>
+            <Logo className="h-24 w-20" />
+            <p className="mt-4 font-heading text-3xl font-extrabold leading-none">Washington Rugby Football Club</p>
+            <p className="mt-2 text-base text-wrfc-blue-100">Est. 1963</p>
           </div>
 
-          {/* Quick Links */}
-          <div className="space-y-6">
-            <h4 className="text-lg font-bold font-nasalization text-gray-900 dark:text-gray-100 border-b-2 border-blue-600 dark:border-blue-400 pb-2 inline-block">
-              Quick Links
-            </h4>
-            <nav>
-              <ul className="space-y-3">
-                <li><FooterLink href="/about">About Us</FooterLink></li>
-                <li><FooterLink href="/membership">Join WRFC</FooterLink></li>
-                <li><FooterLink href="/teams/players">Player Roster</FooterLink></li>
-                <li><FooterLink href="/schedule/game">Game Schedule</FooterLink></li>
-                <li><FooterLink href="/tournaments">Tournaments</FooterLink></li>
-                <li><FooterLink href="/faq">FAQ</FooterLink></li>
-                <li><FooterLink href="/contact">Contact</FooterLink></li>
+          {navSections.map((section) => (
+            <nav key={section.label} aria-label={section.label}>
+              <p className="mb-2 font-heading text-3xl font-extrabold leading-none">{section.label}</p>
+              <ul>
+                {section.items.map((item) => (
+                  <li key={item.href}>
+                    <NavAnchor item={item} className="block py-1.5 font-sans text-base font-normal text-wrfc-blue-50 hover:underline" />
+                  </li>
+                ))}
               </ul>
             </nav>
-          </div>
+          ))}
+        </div>
 
-          {/* Resources */}
-          <div className="space-y-6">
-            <h4 className="text-lg font-bold font-nasalization text-gray-900 dark:text-gray-100 border-b-2 border-blue-600 dark:border-blue-400 pb-2 inline-block">
-              Resources
-            </h4>
-            <nav>
-              <ul className="space-y-3">
-                <li><FooterLink href="/shop">Team Shop</FooterLink></li>
-                <li><FooterLink href="/schedule/practice">Practice Schedule</FooterLink></li>
-                <li><FooterLink href="/teams/coaches">Coaching Staff</FooterLink></li>
-                <li><FooterLink href="/sponsors">Our Sponsors</FooterLink></li>
-                <li><FooterLink href="/alumni">Alumni Network</FooterLink></li>
-                <li><FooterLink href="/media">Media Gallery</FooterLink></li>
-              </ul>
-            </nav>
-          </div>
-
-          {/* Connect */}
-          <div className="space-y-6">
-            <h4 className="text-lg font-bold font-nasalization text-gray-900 dark:text-gray-100 border-b-2 border-blue-600 dark:border-blue-400 pb-2 inline-block">
-              Connect With Us
-            </h4>
-            <div className="space-y-4">
-              <p className="text-sm text-gray-600 dark:text-gray-100">
-                Follow us on social media for the latest updates, match highlights, and community events.
-              </p>
-              <div className="flex space-x-4">
-                <SocialLink 
-                  href="https://discord.gg/XPkXVEySsh" 
-                  aria-label="Discord"
-                  icon={<DiscordIcon />}
-                />
-                <SocialLink 
-                  href="https://www.facebook.com/WashingtonRugbyFootballClub/" 
-                  aria-label="Facebook"
-                  icon={<FacebookIcon />}
-                />
-                <SocialLink 
-                  href="https://x.com/WRFC_DC" 
-                  aria-label="X (Twitter)"
-                  icon={<TwitterIcon />}
-                />
-                <SocialLink 
-                  href="https://www.instagram.com/wrfc1963/" 
-                  aria-label="Instagram"
-                  icon={<InstagramIcon />}
-                />
-                <SocialLink 
-                  href="https://en.wikipedia.org/wiki/Washington_Rugby_Football_Club" 
-                  aria-label="Wikipedia"
-                  icon={<WikipediaIcon />}
-                />
-              </div>
-            </div>
+        <div className="mt-12 flex flex-col gap-6 border-t-2 border-white/25 pt-6 md:flex-row md:items-center md:justify-between">
+          <ul className="flex flex-wrap gap-x-6">
+            {utilityLinks.map((item) => (
+              <li key={item.href}>
+                <NavAnchor item={item} className="block py-2 text-lg font-semibold hover:underline" />
+              </li>
+            ))}
+          </ul>
+          <div className="flex gap-5">
+            <SocialLink href="https://discord.gg/XPkXVEySsh" aria-label="Discord" icon={<DiscordIcon />} />
+            <SocialLink href="https://www.facebook.com/WashingtonRugbyFootballClub/" aria-label="Facebook" icon={<FacebookIcon />} />
+            <SocialLink href="https://x.com/WRFC_DC" aria-label="X (Twitter)" icon={<TwitterIcon />} />
+            <SocialLink href="https://www.instagram.com/wrfc1963/" aria-label="Instagram" icon={<InstagramIcon />} />
+            <SocialLink href="https://en.wikipedia.org/wiki/Washington_Rugby_Football_Club" aria-label="Wikipedia" icon={<WikipediaIcon />} />
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="mt-16 pt-8 border-t border-gray-200 dark:border-gray-800">
-          <div className="flex flex-col md:flex-row justify-between items-start space-y-4 md:space-y-0">
-            <div className="flex flex-col items-start space-y-1">
-              <p className="text-sm text-gray-600 dark:text-gray-100 font-jetbrains">
-                © {new Date().getFullYear()} Washington DC Rugby Foundation. All rights reserved.
-              </p>
-              <p className="text-xs text-gray-400 dark:text-gray-500 font-jetbrains">
-                This website is powered by <a href="https://nodetus.com" target="_blank" rel="noopener noreferrer" className="text-wrfc-red hover:text-wrfc-red/80">Nodetus</a>, your friendly AI Integrators
-              </p>
-            </div>
-            <div className="flex space-x-6 text-sm text-gray-600 dark:text-gray-100">
-              <Link href="/privacy" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-                Privacy Policy
-              </Link>
-              <Link href="/terms" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-                Terms of Use
-              </Link>
-            </div>
+        <div className="mt-6 flex flex-col gap-3 text-sm text-wrfc-blue-100 md:flex-row md:justify-between">
+          <div>
+            © {new Date().getFullYear()} Washington DC Rugby Foundation. All rights reserved. Website powered by{' '}
+            <a href="https://nodetus.com" target="_blank" rel="noopener noreferrer" className="underline">Nodetus</a>, your friendly AI Integrators.
+          </div>
+          <div className="flex gap-6">
+            <Link href="/privacy" className="hover:underline">Privacy Policy</Link>
+            <Link href="/terms" className="hover:underline">Terms of Use</Link>
           </div>
         </div>
       </div>
@@ -132,32 +61,13 @@ export default function Footer() {
   )
 }
 
-function FooterLink({ href, children }: { href: string; children: React.ReactNode }) {
-  return (
-    <Link 
-      href={href}
-      className="text-gray-700 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 font-jetbrains text-sm transition-colors flex items-center group"
-    >
-      <span className="transform translate-x-0 group-hover:translate-x-1 transition-transform">
-        {children}
-      </span>
-    </Link>
-  )
-}
-
-function SocialLink({ href, icon, ...props }: { 
-  href: string; 
+function SocialLink({ href, icon, ...props }: {
+  href: string;
   icon: React.ReactNode;
   'aria-label': string;
 }) {
   return (
-    <a 
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-gray-600 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors transform hover:scale-110"
-      {...props}
-    >
+    <a href={href} target="_blank" rel="noopener noreferrer" className="flex h-11 w-8 items-center justify-center hover:text-wrfc-blossom" {...props}>
       {icon}
     </a>
   )
