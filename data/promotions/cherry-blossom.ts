@@ -17,7 +17,7 @@ export const cherryBlossomPromotion: Promotion = {
   id: 'cherry-blossom-2027',
   title: 'Cherry Blossom Tournament 2027',
   description: 'The 59th Annual Cherry Blossom Rugby Tournament returns in spring 2027. Date and venue to be announced.',
-  imageUrl: '/assets/pictures/138A4076.jpg',
+  imageUrl: '/assets/pictures/2025_irish_ox.jpg',
   buttonText: 'Tournament Details',
   buttonUrl: ZEFFY_LINKS.cherryBlossom.registration || '/tournaments/cherry-blossom',
   startDate: '2026-12-01T00:00:00Z',
@@ -37,10 +37,10 @@ export const cherryBlossomPromotion: Promotion = {
       <p class="mb-4"><strong>Date:</strong> April 2027 (to be confirmed)</p>
       <p class="mb-4"><strong>Format:</strong> 15s — Men's &amp; Women's club, college and high school brackets</p>
 
-      <p class="mb-4">Registration typically opens in December. Teams that played in 2026 will be emailed first.</p>
+      <p class="mb-4">Registration has not opened yet. Teams that played in 2026 will be emailed first.</p>
 
       <p class="mt-4">Questions or want on the notification list? Email <a href="mailto:cbt-chair@washingtonrugby.org" class="underline">cbt-chair@washingtonrugby.org</a>.</p>
     `,
-    imageUrl: '/assets/pictures/138A4076.jpg'
+    imageUrl: '/assets/pictures/2025_irish_ox.jpg'
   }
 };

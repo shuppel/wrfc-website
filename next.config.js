@@ -71,6 +71,12 @@ const nextConfig = {
   // Redirects for SEO
   async redirects() {
     return [
+      // The crest has a new file name because logos are cached for a year.
+      {
+        source: '/logos/wrfc_logo.png',
+        destination: '/logos/wrfc-crest.png',
+        permanent: true,
+      },
       // Redirect www to non-www (if needed)
       {
         source: '/:path*',

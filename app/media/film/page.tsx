@@ -20,7 +20,7 @@ export default function FilmRoomPage() {
       name: 'Washington Rugby Football Club',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://washingtonrugby.org/logos/wrfc_logo.png'
+        url: 'https://washingtonrugby.org/logos/wrfc-crest.png'
       }
     }
   });

@@ -90,7 +90,8 @@ export const cherryBlossomTournaments: TournamentYear[] = [
     ],
     registrationOpen: false,
     feesConfirmed: false,
-    registrationOpens: 'December 2026',
+    // Set registrationOpens once the committee picks a date; until then pages say
+    // entry isn't open yet.
     paymentDeadlineDays: 14,
     highlights: [
       '59th Annual Cherry Blossom Tournament',

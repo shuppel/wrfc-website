@@ -53,7 +53,9 @@ export default function RegisterPage() {
               Registration Not Yet Open
             </h2>
             <p className="mb-4 text-yellow-900 dark:text-yellow-100">
-              Registration for CBT {tournament.year} opens on {tournament.registrationOpens}.
+              {tournament.registrationOpens
+                ? `Registration for CBT ${tournament.year} opens ${tournament.registrationOpens}.`
+                : `The opening date for CBT ${tournament.year} registration hasn't been announced yet.`}
             </p>
             <p className="mb-4 text-yellow-900 dark:text-yellow-100">
               Please check back then or email{' '}

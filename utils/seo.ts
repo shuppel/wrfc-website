@@ -6,7 +6,7 @@ const SEO_DATA = {
   home: {
     title: 'WRFC - Washington Rugby Football Club',
     description: 'Home of Washington Rugby Football Club - Tradition, Excellence, Community since 1963',
-    imagePath: '/logos/wrfc_logo.png',
+    imagePath: '/logos/wrfc-crest.png',
     keywords: ['rugby', 'washington rugby', 'washington dc rugby', 'wrfc', 'washington rfc'],
   },
   about: {

@@ -67,7 +67,7 @@ export const SAMPLE_DATA = {
       id: 'wrfc',
       name: 'Washington Rugby Football Club',
       shortName: 'WRFC',
-      logo: '/logos/wrfc_logo.png',
+      logo: '/logos/wrfc-crest.png',
       city: 'Washington',
       state: 'DC'
     },
@@ -208,7 +208,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-02-22',
       time: '13:00',
@@ -238,7 +238,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-03-15',
       time: '13:00',
@@ -268,7 +268,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-03-22',
       time: '13:00',
@@ -293,7 +293,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'raleigh',
@@ -328,7 +328,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-04-05',
       time: '13:00',
@@ -359,7 +359,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2024-09-14',
       time: '13:00',
@@ -392,7 +392,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2024-09-14',
       time: '13:00',
@@ -419,7 +419,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'baltimore',
@@ -452,7 +452,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'nova',
@@ -485,7 +485,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'nova',
@@ -518,7 +518,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'schuylkill',
@@ -551,7 +551,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'schuylkill',
@@ -590,7 +590,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2024-10-19',
       time: '13:00',
@@ -623,7 +623,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2024-10-19',
       time: '13:00',
@@ -650,7 +650,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'norfolk',
@@ -689,7 +689,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2024-11-02',
       time: '13:00',
@@ -722,7 +722,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2024-11-02',
       time: '13:00',
@@ -749,7 +749,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'norfolk',
@@ -791,7 +791,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2024-09-22',
       time: '13:00',
@@ -821,7 +821,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'baltimore',
@@ -862,7 +862,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'WRFC',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2024-10-20',
       time: '13:00',
@@ -892,7 +892,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'rocky-gorge',
@@ -925,7 +925,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'rocky-gorge',
@@ -964,7 +964,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-09-20',
       time: '13:00',
@@ -997,7 +997,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-09-20',
       time: '13:00',
@@ -1030,7 +1030,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-09-27',
       time: '13:00',
@@ -1063,7 +1063,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-09-27',
       time: '13:00',
@@ -1090,7 +1090,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'perc',
@@ -1123,7 +1123,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'perc',
@@ -1156,7 +1156,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'nova',
@@ -1189,7 +1189,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       awayTeam: {
         id: 'nova',
@@ -1228,7 +1228,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD1',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-10-25',
       time: '13:00',
@@ -1256,7 +1256,7 @@ export const SAMPLE_DATA = {
         id: 'wrfc',
         name: 'Washington Rugby Football Club',
         shortName: 'Washington MD3',
-        logo: '/logos/wrfc_logo.png'
+        logo: '/logos/wrfc-crest.png'
       },
       date: '2025-10-25',
       time: '15:00',

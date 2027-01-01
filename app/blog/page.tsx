@@ -18,7 +18,7 @@ export default function BlogPage() {
       name: 'Washington Rugby Football Club',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://washingtonrugby.org/logos/wrfc_logo.png'
+        url: 'https://washingtonrugby.org/logos/wrfc-crest.png'
       }
     },
     blogPost: posts.map(post => ({

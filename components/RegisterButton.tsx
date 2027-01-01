@@ -26,7 +26,7 @@ export default function RegisterButton({ registrationUrl }: RegisterButtonProps)
           className="relative font-bold py-6 px-6 transition-all duration-300"
         >
           <Link href="/tournaments/cherry-blossom">
-            Registration Opens {tournament.registrationOpens ?? 'Soon'}
+            {tournament.registrationOpens ? `Registration Opens ${tournament.registrationOpens}` : 'Registration Not Open Yet'}
             <ArrowRight className="ml-2 w-4 h-4" />
           </Link>
         </Button>

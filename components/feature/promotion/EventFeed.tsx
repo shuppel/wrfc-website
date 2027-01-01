@@ -54,15 +54,15 @@ export default function EventFeed({ renderedAt }: EventFeedProps) {
   return (
     <section
       aria-labelledby="whats-on-heading"
-      className="w-full rounded-2xl border border-white/15 bg-black/30 backdrop-blur-md shadow-2xl text-left"
+      className="w-full self-start bg-wrfc-navy text-left"
     >
       <header className="flex items-center justify-between px-5 pt-5 pb-3">
-        <h2 id="whats-on-heading" className="font-heading text-xl font-bold tracking-wide text-white">
+        <h2 id="whats-on-heading" className="font-heading text-4xl font-extrabold leading-none text-white md:text-4xl">
           What&apos;s On
         </h2>
         <Link
           href="/schedule/events"
-          className="inline-flex items-center gap-1 text-sm font-semibold text-gray-200 hover:text-white rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+          className="inline-flex items-center gap-1 text-sm font-semibold text-wrfc-blue-50 hover:text-white rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
         >
           Full schedule
           <ArrowRight className="w-4 h-4" weight="bold" />
@@ -105,14 +105,14 @@ function FeedRow({
     <>
       {/* Date tile */}
       <div
-        className={`flex h-14 w-14 shrink-0 flex-col items-center justify-center rounded-xl text-white ${
-          highlight ? 'bg-wrfc-red shadow-lg shadow-red-900/40' : 'bg-white/10'
+        className={`flex h-14 w-14 shrink-0 flex-col items-center justify-center text-white ${
+          highlight ? 'bg-wrfc-red' : 'bg-white/10'
         }`}
         aria-hidden="true"
       >
         {item.start ? (
           <>
-            <span className="text-[11px] font-semibold uppercase tracking-wider leading-none opacity-90">
+            <span className="text-sm font-semibold leading-none">
               {formatPart(item.start, { month: 'short' })}
             </span>
             <span className="font-heading text-2xl font-bold leading-none mt-1">
@@ -126,21 +126,21 @@ function FeedRow({
 
       {/* Details */}
       <div className="min-w-0 flex-1">
-        <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-300">
+        <p className="text-sm font-semibold text-wrfc-blue-100">
           {highlight ? 'Next up' : KIND_LABEL[item.kind]}
-          {item.recurrence && <span className="text-gray-400"> · {item.recurrence}</span>}
+          {item.recurrence && <span className="text-wrfc-blue-100"> · {item.recurrence}</span>}
         </p>
-        <p className="font-semibold text-white leading-snug">
+        <p className="text-lg font-semibold text-white leading-snug">
           {item.title}
         </p>
         {item.note && (
-          <p className="mt-1 inline-flex items-center gap-1 text-sm text-gray-300">
+          <p className="mt-1 inline-flex items-center gap-1 text-sm text-wrfc-blue-100">
             <InstagramLogo className="w-3.5 h-3.5" weight="bold" />
             {item.note}
           </p>
         )}
         {(time || item.location) && (
-          <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-sm text-gray-300">
+          <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-sm text-wrfc-blue-100">
             {time && (
               <span className="inline-flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5" weight="bold" />
@@ -168,7 +168,7 @@ function FeedRow({
   );
 
   const rowClass =
-    'group flex w-full items-start gap-4 rounded-xl px-3 py-3 text-left transition-colors hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70';
+    'group flex w-full items-start gap-4 px-3 py-3 text-left transition-colors hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70';
 
   if (item.zeffyFormUrl) {
     const url = item.zeffyFormUrl;
